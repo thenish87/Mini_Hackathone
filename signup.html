@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="signup.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <div class="form-container">
+        <h1 id="title">Sign Up</h1>
+        <form id="signupForm">
+            <div id="nameField" class="input-field">
+                <i class="fas fa-user"></i>
+                <input type="text" id="usernameSignup" placeholder="Name" />
+                <span class="error"></span>
+            </div>
+            <div class="input-field">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="emailSignup" placeholder="Email" />
+                <span class="error"></span>
+            </div>
+            <div class="input-field">
+                <i class="fas fa-lock"></i>
+                <input type="password" id="passwordSignup" placeholder="Password (Abc@123)" />
+                <span class="error"></span>
+            </div>
+            <button id="submitBtn" type="submit">Register</button>
+        </form>
+        <div class="switch-btns">
+            <button id="registrationBtn" class="active">Sign Up</button>
+            <button id="signinBtn">Sign In</button>
+        </div>
+        <div id="messageSignup"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feed - MDA Social App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="feed-header">
+        <div id="currentUserName" class="user-name">User Name</div>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <!-- Feed Container -->
+    <div class="feed-container">
+
+        <!-- Post Creator -->
+        <div class="post-creator">
+            <textarea id="userpost" placeholder="What's on your mind?"></textarea>
+
+            <!-- Buttons -->
+            <div class="post-actions">
+                <button class="emoji-button" onclick="EmojiPicker(event)">😊</button>
+                <button id="createPostBtn" class="post-btn">Post</button>
+            </div>
+
+            <!-- Emoji Picker -->
+            <div id="emojiPicker" class="emoji-picker"></div>
+        </div>
+
+        <!-- Search & Filter -->
+        <div class="search-filter">
+            <input type="text" id="searchInput" placeholder="Search posts...">
+            <select id="sortSelect">
+                <option value="latest">Latest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="mostLiked">Most Liked</option>
+            </select>
+        </div>
+
+        <!-- Posts -->
+        <div id="posts"></div>
+    </div>
+
+    <!-- Comment Modal -->
+    <div id="commentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeCommentModal()">&times;</span>
+            <textarea id="commentInput" rows="4" placeholder="Write a comment..."></textarea>
+            <button onclick="submitComment()">Add Comment</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
